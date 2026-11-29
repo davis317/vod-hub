@@ -60,6 +60,7 @@ EXTRA = [
     ("东篱", "https://fastly.jsdelivr.net/gh/chitue/dongliTV@main/api.json"),
     ("香雅情", "https://fastly.jsdelivr.net/gh/xyq254245/xyqonlinerule@main/XYQTVBox.json"),
 ]
+PLUS_JS_MAX = 40
 EXTRA_DROP = re.compile(r"應用商店|应用商店|请勿|AList|玩偶|评书|Nostr|路飞|茉莉|广告|弹幕|TG|Youtube|YouTube|书籍|KTV|MV|酷狗|音频|直播|^搜索|豆瓣|配置|推送|PikPak|Samba|Emby|Alist|alist|纸条|紙條")
 
 EXTRA_API = re.compile(r"wogg|quark|aliyun|alist|aliyundrive|\\bpan|pan_|panta|115|pikpak|xunlei|tianyi|123pan|lanzou|cloud189|baidu.*pan|magnet|cili")
@@ -160,6 +161,17 @@ def main():
         seen.add(k)
         s["key"] = f"{s.pop('_src')}_{s.get('key', n)}"
         plus[g].append(s)
+    # js(drpy) 站每个都要起一个 QuickJS 运行时，电视上 147 个 js 站搜两次就 OOM（实测），限量
+    njs = 0
+    for g in GROUPS:
+        kept = []
+        for s in plus[g]:
+            if ".js" in str(s.get("api", "")):
+                njs += 1
+                if njs > PLUS_JS_MAX:
+                    continue
+            kept.append(s)
+        plus[g] = kept
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     for path, k in ((OUT, keep), (OUT.replace(".json", "-plus.json"), plus)):
         json.dump(assemble(d, home, k, rank), open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
