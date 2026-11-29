@@ -1,15 +1,15 @@
 {
- "generated": "2026-11-29 12:42:21",
+ "generated": "2026-11-29 16:46:54",
  "order": [
   "zy360",
   "mdzy",
   "rycj",
   "ikun",
-  "jinying",
-  "huya"
+  "jinying"
  ],
  "last_resort": [
   "dongpian",
+  "huya",
   "hongniu",
   "huohu",
   "guangsu",
@@ -44,15 +44,15 @@
    "api": "https://jyzyapi.com/provide/vod/",
    "tier": 2
   },
-  "huya": {
-   "adapter": "maccms",
-   "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8/at/json",
-   "tier": 2
-  },
   "dongpian": {
    "adapter": "dongpian",
    "api": "https://dongpian.ai",
    "tier": 1
+  },
+  "huya": {
+   "adapter": "maccms",
+   "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8/at/json",
+   "tier": 2
   },
   "hongniu": {
    "adapter": "maccms",
