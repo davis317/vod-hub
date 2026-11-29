@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-27 07:42:37",
+ "generated": "2026-11-29 12:42:21",
  "order": [
   "zy360",
-  "huya",
   "mdzy",
   "rycj",
   "ikun",
-  "jinying"
+  "jinying",
+  "huya"
  ],
  "last_resort": [
   "dongpian",
@@ -22,11 +22,6 @@
   "zy360": {
    "adapter": "maccms",
    "api": "https://360zy.com/api.php/provide/vod/",
-   "tier": 2
-  },
-  "huya": {
-   "adapter": "maccms",
-   "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8/at/json",
    "tier": 2
   },
   "mdzy": {
@@ -47,6 +42,11 @@
   "jinying": {
    "adapter": "maccms",
    "api": "https://jyzyapi.com/provide/vod/",
+   "tier": 2
+  },
+  "huya": {
+   "adapter": "maccms",
+   "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8/at/json",
    "tier": 2
   },
   "dongpian": {
