@@ -7,7 +7,7 @@
 - spider/parses/rules 等原样沿用上游，所以上游更新 jar 时这里每天自动跟上。
 输出：tvbox/jingxuan.json
 """
-import json, os, re, sys, urllib.request
+import json, os, re, sys, urllib.parse, urllib.request
 
 UP = "https://fastly.jsdelivr.net/gh/niubihu1/tvbox@main/1.json"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -51,16 +51,69 @@ def clean(name):
     return name.split(" ")[0] if name else "站点"
 
 
-def load_up():
-    raw = urllib.request.urlopen(UP, timeout=60).read().decode("utf-8")
+# 补充仓：基础仓之外再并入这些仓里「基础仓没有的站」，保证资源量；每个站带上自己仓的 jar，相对路径转绝对。
+EXTRA = [
+    ("高天", "https://fastly.jsdelivr.net/gh/gaotianliuyun/gao@master/js.json"),
+    ("qist", "https://fastly.jsdelivr.net/gh/qist/tvbox@master/jsm.json"),
+    ("真心", "https://www.252035.xyz/z/FongMi.json"),
+    ("PG", "https://www.252035.xyz/p/jsm.json"),
+    ("东篱", "https://fastly.jsdelivr.net/gh/chitue/dongliTV@main/api.json"),
+    ("香雅情", "https://fastly.jsdelivr.net/gh/xyq254245/xyqonlinerule@main/XYQTVBox.json"),
+]
+EXTRA_DROP = re.compile(r"應用商店|应用商店|请勿|AList|玩偶|评书|Nostr|路飞|茉莉|广告|弹幕|TG|Youtube|YouTube|书籍|KTV|MV|酷狗|音频|直播|^搜索|豆瓣|配置|推送|PikPak|Samba|Emby|Alist|alist|纸条|紙條")
+
+EXTRA_API = re.compile(r"wogg|quark|aliyun|alist|aliyundrive|\\bpan|pan_|panta|115|pikpak|xunlei|tianyi|123pan|lanzou|cloud189|baidu.*pan|magnet|cili")
+
+
+def fetch(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "okhttp/3.12.13"})
+    raw = urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "ignore")
     raw = re.sub(r"^\s*//.*$", "", raw, flags=re.M)
     return json.loads(raw)
+
+
+def load_up():
+    return fetch(UP)
+
+
+def absol(v, base):
+    if isinstance(v, str) and v.startswith("./"):
+        return urllib.parse.urljoin(base, v)
+    return v
+
+
+def extra_sites():
+    out = []
+    for tag, url in EXTRA:
+        try:
+            d = fetch(url)
+        except Exception as e:
+            print("skip", tag, e)
+            continue
+        spider = d.get("spider")
+        if isinstance(spider, str):
+            path, _, rest = spider.partition(";")
+            spider = absol(path, url) + (";" + rest if rest else "")
+        for s in d.get("sites", []):
+            s = dict(s)
+            for k in ("api", "ext", "jar"):
+                s[k] = absol(s.get(k), url)
+            if s.get("ext") is None:
+                s.pop("ext")
+            if s.get("jar") is None:
+                s.pop("jar")
+                if str(s.get("api", "")).startswith("csp_") and spider:
+                    s["jar"] = spider
+            s["_src"] = tag
+            out.append(s)
+    return out
 
 
 def main():
     d = load_up()
     rank = json.load(open(RANK)) if os.path.exists(RANK) else {}
     home, keep = None, {g: [] for g in GROUPS}
+    seen = set()
     for s in d["sites"]:
         if s.get("key") == "豆瓣":
             home = dict(s, name="🔥 首页·豆瓣热播")
@@ -69,12 +122,27 @@ def main():
         if DROP_API.search(api) or DROP_WORD.search(n):
             continue
         g = group_of(s)
+        seen.add((g, clean(n)))
+        keep[g].append(s)
+    base_n = sum(len(v) for v in keep.values())
+    for s in extra_sites():
+        api, n = str(s.get("api", "")), s.get("name", "")
+        blob = (api + " " + str(s.get("ext", ""))).lower()
+        if DROP_API.search(api) or DROP_WORD.search(n) or EXTRA_DROP.search(n) or EXTRA_API.search(blob):
+            continue
+        g = group_of(s)
+        k = (g, clean(n))
+        if k in seen:
+            continue
+        seen.add(k)
+        s["key"] = f"{s.pop('_src')}_{s.get('key', n)}"
         keep[g].append(s)
     sites = [home] if home else []
     used = set()
     for g in GROUPS:
         lst = sorted(keep[g], key=lambda s: -rank.get(s.get("name", ""), -1))
         for s in lst:
+            s.pop("_src", None)
             base = clean(s.get("name", ""))
             nm = f"{ICON[g]} {g}·{base}"
             i = 2
@@ -88,7 +156,7 @@ def main():
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     json.dump(out, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     cnt = {g: len(keep[g]) for g in GROUPS}
-    print("sites", len(sites), cnt)
+    print("sites", len(sites), "base", base_n, cnt)
 
 
 if __name__ == "__main__":
