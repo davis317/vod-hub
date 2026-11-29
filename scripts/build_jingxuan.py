@@ -143,7 +143,9 @@ def assemble(d, home, keep, rank, limit_search=False):
 
 
 def main():
-    # 电视只有 1GB：一次搜 ~290 个站会 OOM 崩溃（实测），所以拆成两份——
+    # 拆成两份（主仓默认 + 扩展仓备用），各自体量与 niubihu 原版相当。
+    # 注：电视上搜索崩溃实测与站点数无关（6 站小仓内存曲线一样），是连续搜索时上一次的线程还没释放；
+    # 所以不再限制哪些站可搜（limit_search=False）。
     # jingxuan.json = 主仓（niubihu 精简，~130 站，默认）；jingxuan-plus.json = 扩展仓（其他 6 个仓里主仓没有的站）。
     d = load_up()
     rank = json.load(open(RANK)) if os.path.exists(RANK) else {}
@@ -183,7 +185,7 @@ def main():
             kept.append(s)
         plus[g] = kept
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
-    for path, k, lim in ((OUT, keep, True), (OUT.replace(".json", "-plus.json"), plus, False)):
+    for path, k, lim in ((OUT, keep, False), (OUT.replace(".json", "-plus.json"), plus, False)):
         json.dump(assemble(d, home, k, rank, lim), open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         print(os.path.basename(path), sum(len(v) for v in k.values()), {g: len(k[g]) for g in GROUPS})
 
