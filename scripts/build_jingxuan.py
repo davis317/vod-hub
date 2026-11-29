@@ -111,10 +111,32 @@ def extra_sites():
     return out
 
 
+def assemble(d, home, keep, rank):
+    sites = [home] if home else []
+    used = set()
+    for g in GROUPS:
+        lst = sorted(keep[g], key=lambda s: -rank.get(s.get("name", ""), -1))
+        for s in lst:
+            s = dict(s); s.pop("_src", None)
+            base = clean(s.get("name", ""))
+            nm = f"{ICON[g]} {g}·{base}"
+            i = 2
+            while nm in used:
+                nm = f"{ICON[g]} {g}·{base}{i}"; i += 1
+            used.add(nm)
+            sites.append(dict(s, name=nm))
+    out = {k: v for k, v in d.items() if k != "sites"}
+    out["sites"] = sites
+    out.pop("logo", None)
+    return out
+
+
 def main():
+    # 电视只有 1GB：一次搜 ~290 个站会 OOM 崩溃（实测），所以拆成两份——
+    # jingxuan.json = 主仓（niubihu 精简，~130 站，默认）；jingxuan-plus.json = 扩展仓（其他 6 个仓里主仓没有的站）。
     d = load_up()
     rank = json.load(open(RANK)) if os.path.exists(RANK) else {}
-    home, keep = None, {g: [] for g in GROUPS}
+    home, keep, plus = None, {g: [] for g in GROUPS}, {g: [] for g in GROUPS}
     seen = set()
     for s in d["sites"]:
         if s.get("key") == "豆瓣":
@@ -126,7 +148,6 @@ def main():
         g = group_of(s)
         seen.add((g, clean(n)))
         keep[g].append(s)
-    base_n = sum(len(v) for v in keep.values())
     for s in extra_sites():
         api, n = str(s.get("api", "")), s.get("name", "")
         blob = (api + " " + str(s.get("ext", ""))).lower()
@@ -138,27 +159,11 @@ def main():
             continue
         seen.add(k)
         s["key"] = f"{s.pop('_src')}_{s.get('key', n)}"
-        keep[g].append(s)
-    sites = [home] if home else []
-    used = set()
-    for g in GROUPS:
-        lst = sorted(keep[g], key=lambda s: -rank.get(s.get("name", ""), -1))
-        for s in lst:
-            s.pop("_src", None)
-            base = clean(s.get("name", ""))
-            nm = f"{ICON[g]} {g}·{base}"
-            i = 2
-            while nm in used:
-                nm = f"{ICON[g]} {g}·{base}{i}"; i += 1
-            used.add(nm)
-            sites.append(dict(s, name=nm))
-    out = {k: v for k, v in d.items() if k != "sites"}
-    out["sites"] = sites
-    out.pop("logo", None)
+        plus[g].append(s)
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
-    json.dump(out, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    cnt = {g: len(keep[g]) for g in GROUPS}
-    print("sites", len(sites), "base", base_n, cnt)
+    for path, k in ((OUT, keep), (OUT.replace(".json", "-plus.json"), plus)):
+        json.dump(assemble(d, home, k, rank), open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print(os.path.basename(path), sum(len(v) for v in k.values()), {g: len(k[g]) for g in GROUPS})
 
 
 if __name__ == "__main__":
