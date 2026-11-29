@@ -112,20 +112,30 @@ def extra_sites():
     return out
 
 
-def assemble(d, home, keep, rank):
+SEARCH_GROUPS_ALWAYS = ("动漫", "海外", "资源站")
+
+
+def assemble(d, home, keep, rank, limit_search=False):
     sites = [home] if home else []
     used = set()
     for g in GROUPS:
         lst = sorted(keep[g], key=lambda s: -rank.get(s.get("name", ""), -1))
         for s in lst:
             s = dict(s); s.pop("_src", None)
+            orig = s.get("name", "")
             base = clean(s.get("name", ""))
             nm = f"{ICON[g]} {g}·{base}"
             i = 2
             while nm in used:
                 nm = f"{ICON[g]} {g}·{base}{i}"; i += 1
             used.add(nm)
-            sites.append(dict(s, name=nm))
+            s = dict(s, name=nm)
+            if limit_search and rank and g not in SEARCH_GROUPS_ALWAYS and s.get("searchable", 1) != 0:
+                # 电视 1GB：搜索是所有可搜站同时并发（~190 线程），128 站全搜会 OOM 崩溃（实测 3 次）。
+                # 只让「电视实测搜热门片有结果」的站参与搜索；其余站不删，左上角照样能进去看。
+                s["searchable"] = 1 if rank.get(orig, 0) > 0 else 0
+                s["quickSearch"] = s["searchable"]
+            sites.append(s)
     out = {k: v for k, v in d.items() if k != "sites"}
     out["sites"] = sites
     out.pop("logo", None)
@@ -173,8 +183,8 @@ def main():
             kept.append(s)
         plus[g] = kept
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
-    for path, k in ((OUT, keep), (OUT.replace(".json", "-plus.json"), plus)):
-        json.dump(assemble(d, home, k, rank), open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    for path, k, lim in ((OUT, keep, True), (OUT.replace(".json", "-plus.json"), plus, False)):
+        json.dump(assemble(d, home, k, rank, lim), open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         print(os.path.basename(path), sum(len(v) for v in k.values()), {g: len(k[g]) for g in GROUPS})
 
 
