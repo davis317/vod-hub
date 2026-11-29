@@ -100,10 +100,12 @@ def extra_sites():
                 s[k] = absol(s.get(k), url)
             if s.get("ext") is None:
                 s.pop("ext")
-            if s.get("jar") is None:
-                s.pop("jar")
-                if str(s.get("api", "")).startswith("csp_") and spider:
-                    s["jar"] = spider
+            if s.get("jar") is not None:
+                continue  # 自带独立 jar 的站同样不并入（内存）
+            s.pop("jar", None)
+            if True:
+                if str(s.get("api", "")).startswith("csp_"):
+                    continue  # 别的仓的 jar 爬虫不并入：电视只有 1GB，多加载几个 jar 搜索时会 OOM 崩溃（实测）
             s["_src"] = tag
             out.append(s)
     return out
