@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01 15:45:22",
+ "generated": "2026-12-01 17:48:03",
  "sources": [
   {
    "id": "dongpian",
@@ -8,9 +8,9 @@
    "api": "https://dongpian.ai",
    "tier": 1,
    "status": "active",
-   "last_ok": "2026-12-01 13:38:28",
-   "last_probe": "2026-12-01 15:41:28",
-   "score": 0.24,
+   "last_ok": "2026-12-01 17:46:28",
+   "last_probe": "2026-12-01 17:46:28",
+   "score": 0.28,
    "note": "自身再聚合 20+ 个上游资源站，一站多线路"
   },
   {
@@ -20,9 +20,9 @@
    "api": "https://360zy.com/api.php/provide/vod/",
    "tier": 2,
    "status": "active",
-   "last_ok": "2026-12-01 11:35:28",
-   "last_probe": "2026-12-01 15:41:28",
-   "score": 0.0
+   "last_ok": "2026-12-01 17:46:28",
+   "last_probe": "2026-12-01 17:46:28",
+   "score": 1.0
   },
   {
    "id": "huya",
@@ -75,7 +75,7 @@
    "api": "https://api.wsyzy.net/api.php/provide/vod/",
    "tier": 3,
    "status": "retire-candidate",
-   "last_probe": "2026-12-01 15:41:28",
+   "last_probe": "2026-12-01 17:46:28",
    "score": 0.0,
    "note": "首测返回非 JSON，观察"
   },
@@ -87,7 +87,7 @@
    "tier": 3,
    "status": "retire-candidate",
    "last_ok": "2026-10-23 20:02:41",
-   "last_probe": "2026-12-01 15:41:28",
+   "last_probe": "2026-12-01 17:46:28",
    "score": 0.0,
    "note": "服务端 10306 广告墙：真实地址被扣；降为机会源，放行时自动回路由"
   },
@@ -154,8 +154,8 @@
    "api": "https://ikunzyapi.com/api.php/provide/vod/",
    "tier": 2,
    "status": "active",
-   "last_ok": "2026-12-01 15:41:28",
-   "last_probe": "2026-12-01 15:41:28",
+   "last_ok": "2026-12-01 17:46:28",
+   "last_probe": "2026-12-01 17:46:28",
    "score": 1.0
   },
   {
@@ -165,8 +165,8 @@
    "api": "https://jyzyapi.com/provide/vod/",
    "tier": 2,
    "status": "active",
-   "last_ok": "2026-12-01 15:41:28",
-   "last_probe": "2026-12-01 15:41:28",
+   "last_ok": "2026-12-01 17:46:28",
+   "last_probe": "2026-12-01 17:46:28",
    "score": 1.0
   },
   {
