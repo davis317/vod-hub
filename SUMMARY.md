@@ -1,21 +1,29 @@
-# 片源体检汇总（自动生成，最近一轮 2026-12-01 17:46:28）
+# 片源体检汇总（自动生成，最近一轮 2026-12-01 21:50:28）
 
-- 可用源 4；当前路由：dongpian > zy360 > ikun > jinying
-- 兜底(last_resort)：huya > hongniu > huohu > guangsu > mdzy > bfzy > rycj > subo > jisu > xinlang
+- 可用源 6；当前路由：dongpian > zy360 > mdzy > rycj > ikun > jinying
+- 兜底(last_resort)：huya > hongniu > huohu > guangsu > bfzy > subo > jisu > xinlang
 
 ## 各源可用率（up 占比）
 | 源 | 状态 | 24h | 7d | 本轮 |
 |---|---|---|---|---|
-| 映屿聚合站 | active | 83% (12次) | 87% (53次) | 3/3 部可播，线路成功率 0.28 |
+| 映屿聚合站 | active | 83% (12次) | 87% (53次) | 3/3 部可播，线路成功率 0.31 |
 | 360 采集站 | active | 75% (12次) | 92% (59次) | 命中 2/3，可播 2 |
+| 虎牙采集站 | standby | 0% (2次) | 14% (14次) | 命中 2/3，可播 0 |
+| 红牛采集站 | standby | 0% (2次) | 0% (10次) | 命中 2/3，可播 0 |
+| 火狐采集站 | standby | 0% (2次) | 0% (10次) | 命中 2/3，可播 0 |
+| 光速采集站 | standby | 0% (2次) | 0% (10次) | 命中 2/3，可播 0 |
 | 无印采集站 | retire-candidate | 0% (12次) | 0% (59次) | 命中 0/3，可播 0（JSONDecodeError: Expecting value: line 1 column 1 (char 0)） |
-| 乐逗（追光主源） | retire-candidate | 0% (12次) | 0% (59次) | 广告墙 10306：真实地址被服务端扣下 |
+| 乐逗（追光主源） | retire-candidate | 0% (12次) | 0% (59次) | 此版本已不再支持, 请更新至最新版本:@https://www.huohua.app |
+| 魔都资源 | active | 70% (10次) | 91% (57次) | 命中 2/3，可播 2 |
+| 暴风采集站 | standby | 0% (2次) | 42% (19次) | 命中 2/3，可播 0 |
+| 如意采集站 | active | 60% (10次) | 91% (57次) | 命中 2/3，可播 2 |
+| 速博采集站 | standby | 0% (2次) | 0% (10次) | 命中 2/3，可播 0 |
+| 极速采集站 | standby | 0% (2次) | 0% (10次) | 命中 2/3，可播 0 |
 | iKun采集站 | active | 92% (12次) | 98% (59次) | 命中 2/3，可播 2 |
 | 金鹰采集站 | active | 83% (12次) | 90% (59次) | 命中 2/3，可播 2 |
+| 新浪采集 | standby | 0% (2次) | 0% (10次) | 命中 2/3，可播 0 |
 
 ## 近期状态变化（最近 20 条）
-- 2026-11-19 17:45:41  极速采集站：active → standby（命中 3/3，可播 0）
-- 2026-11-19 17:45:41  新浪采集：active → standby（命中 3/3，可播 0）
 - 2026-11-20 02:04:42  映屿聚合站：active → standby（2/3 部可播，线路成功率 0.33）
 - 2026-11-20 02:04:42  魔都资源：active → standby（命中 3/3，可播 2）
 - 2026-11-20 02:04:42  iKun采集站：active → standby（命中 1/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]））
@@ -34,6 +42,8 @@
 - 2026-11-29 20:49:26  映屿聚合站：standby → active（3/3 部可播，线路成功率 0.34）
 - 2026-12-01 15:41:28  魔都资源：active → standby（命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]））
 - 2026-12-01 15:41:28  如意采集站：active → standby（命中 1/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]））
+- 2026-12-01 21:50:28  魔都资源：standby → active（命中 2/3，可播 2）
+- 2026-12-01 21:50:28  如意采集站：standby → active（命中 2/3，可播 2）
 
 ## 待办（自动判定）
 - 退役候选：无印采集站 → 需评估修复/退役
