@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02 22:23:45",
+ "generated": "2026-12-03 23:43:58",
  "order": [
   "dongpian",
   "zy360",
@@ -11,12 +11,7 @@
  "last_resort": [
   "huya",
   "hongniu",
-  "huohu",
-  "guangsu",
-  "bfzy",
-  "subo",
-  "jisu",
-  "xinlang"
+  "bfzy"
  ],
  "sources": {
   "dongpian": {
@@ -59,34 +54,9 @@
    "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
    "tier": 2
   },
-  "huohu": {
-   "adapter": "maccms",
-   "api": "https://hhzyapi.com/api.php/provide/vod/",
-   "tier": 2
-  },
-  "guangsu": {
-   "adapter": "maccms",
-   "api": "https://api.guangsuapi.com/api.php/provide/vod/",
-   "tier": 2
-  },
   "bfzy": {
    "adapter": "maccms",
    "api": "https://bfzyapi.com/api.php/provide/vod/",
-   "tier": 2
-  },
-  "subo": {
-   "adapter": "maccms",
-   "api": "https://subocaiji.com/api.php/provide/vod/",
-   "tier": 2
-  },
-  "jisu": {
-   "adapter": "maccms",
-   "api": "https://jszyapi.com/api.php/provide/vod/",
-   "tier": 2
-  },
-  "xinlang": {
-   "adapter": "maccms",
-   "api": "http://api.xinlangapi.com/xinlangapi.php/provide/vod/",
    "tier": 2
   }
  },
