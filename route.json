@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 22:57:54",
+ "generated": "2026-12-09 23:28:04",
  "order": [
   "dongpian",
   "zy360",
@@ -10,7 +10,6 @@
  ],
  "last_resort": [
   "huya",
-  "bfzy",
   "jisu"
  ],
  "sources": {
@@ -47,11 +46,6 @@
   "huya": {
    "adapter": "maccms",
    "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8/at/json",
-   "tier": 2
-  },
-  "bfzy": {
-   "adapter": "maccms",
-   "api": "https://bfzyapi.com/api.php/provide/vod/",
    "tier": 2
   },
   "jisu": {
