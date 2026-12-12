@@ -1,19 +1,49 @@
 {
- "generated": "2026-12-12 00:36:44",
+ "generated": "2026-12-12 21:03:46",
  "order": [
-  "dongpian",
-  "bfzy",
+  "zy360",
+  "huya",
+  "mdzy",
   "rycj",
-  "jinying",
-  "huya"
+  "ikun",
+  "jinying"
  ],
  "last_resort": [
-  "zy360",
-  "mdzy",
-  "jisu",
-  "ikun"
+  "dongpian",
+  "bfzy",
+  "jisu"
  ],
  "sources": {
+  "zy360": {
+   "adapter": "maccms",
+   "api": "https://360zy.com/api.php/provide/vod/",
+   "tier": 2
+  },
+  "huya": {
+   "adapter": "maccms",
+   "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8/at/json",
+   "tier": 2
+  },
+  "mdzy": {
+   "adapter": "maccms",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+   "tier": 2
+  },
+  "rycj": {
+   "adapter": "maccms",
+   "api": "https://cj.rycjapi.com/api.php/provide/vod/",
+   "tier": 2
+  },
+  "ikun": {
+   "adapter": "maccms",
+   "api": "https://ikunzyapi.com/api.php/provide/vod/",
+   "tier": 2
+  },
+  "jinying": {
+   "adapter": "maccms",
+   "api": "https://jyzyapi.com/provide/vod/",
+   "tier": 2
+  },
   "dongpian": {
    "adapter": "dongpian",
    "api": "https://dongpian.ai",
@@ -24,39 +54,9 @@
    "api": "https://bfzyapi.com/api.php/provide/vod/",
    "tier": 2
   },
-  "rycj": {
-   "adapter": "maccms",
-   "api": "https://cj.rycjapi.com/api.php/provide/vod/",
-   "tier": 2
-  },
-  "jinying": {
-   "adapter": "maccms",
-   "api": "https://jyzyapi.com/provide/vod/",
-   "tier": 2
-  },
-  "huya": {
-   "adapter": "maccms",
-   "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8/at/json",
-   "tier": 2
-  },
-  "zy360": {
-   "adapter": "maccms",
-   "api": "https://360zy.com/api.php/provide/vod/",
-   "tier": 2
-  },
-  "mdzy": {
-   "adapter": "maccms",
-   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
-   "tier": 2
-  },
   "jisu": {
    "adapter": "maccms",
    "api": "https://jszyapi.com/api.php/provide/vod/",
-   "tier": 2
-  },
-  "ikun": {
-   "adapter": "maccms",
-   "api": "https://ikunzyapi.com/api.php/provide/vod/",
    "tier": 2
   }
  },

@@ -2,10 +2,28 @@
  "wallpaper": "https://bing.biturl.top/?resolution=1920&format=image&index=0&mkt=zh-CN",
  "sites": [
   {
-   "key": "vh_bfzy",
-   "name": "暴风采集站",
+   "key": "vh_zy360",
+   "name": "360 采集站",
    "type": 1,
-   "api": "https://bfzyapi.com/api.php/provide/vod/",
+   "api": "https://360zy.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "vh_huya",
+   "name": "虎牙采集站",
+   "type": 1,
+   "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8/at/json",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "vh_mdzy",
+   "name": "魔都资源",
+   "type": 1,
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -20,19 +38,19 @@
    "filterable": 1
   },
   {
-   "key": "vh_jinying",
-   "name": "金鹰采集站",
+   "key": "vh_ikun",
+   "name": "iKun采集站",
    "type": 1,
-   "api": "https://jyzyapi.com/provide/vod/",
+   "api": "https://ikunzyapi.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
   },
   {
-   "key": "vh_huya",
-   "name": "虎牙采集站",
+   "key": "vh_jinying",
+   "name": "金鹰采集站",
    "type": 1,
-   "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8/at/json",
+   "api": "https://jyzyapi.com/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
