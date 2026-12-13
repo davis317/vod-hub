@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-13 21:40:30",
+ "generated": "2026-12-14 01:43:17",
  "order": [
   "dongpian",
+  "mdzy",
   "rycj",
   "ikun",
-  "jinying",
-  "zy360",
-  "huya",
-  "mdzy"
+  "jinying"
  ],
  "last_resort": [
+  "zy360",
+  "huya",
   "bfzy",
   "jisu"
  ],
@@ -18,6 +18,11 @@
    "adapter": "dongpian",
    "api": "https://dongpian.ai",
    "tier": 1
+  },
+  "mdzy": {
+   "adapter": "maccms",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+   "tier": 2
   },
   "rycj": {
    "adapter": "maccms",
@@ -42,11 +47,6 @@
   "huya": {
    "adapter": "maccms",
    "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8/at/json",
-   "tier": 2
-  },
-  "mdzy": {
-   "adapter": "maccms",
-   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
    "tier": 2
   },
   "bfzy": {
