@@ -1,30 +1,27 @@
-# 片源体检汇总（自动生成，最近一轮 2026-12-14 09:50:02）
+# 片源体检汇总（自动生成，最近一轮 2026-12-14 21:05:47）
 
-- 可用源 7；当前路由：dongpian > zy360 > huya > mdzy > rycj > ikun > jinying
-- 兜底(last_resort)：bfzy > jisu
+- 可用源 6；当前路由：mdzy > rycj > jinying > zy360 > huya > ikun
+- 兜底(last_resort)：dongpian > bfzy > jisu
 
 ## 各源可用率（up 占比）
 | 源 | 状态 | 24h | 7d | 本轮 |
 |---|---|---|---|---|
-| 映屿聚合站 | active | 57% (7次) | 78% (63次) | 3/3 部可播，线路成功率 0.61 |
-| 360 采集站 | active | 56% (9次) | 80% (66次) | 命中 2/3，可播 2 |
-| 虎牙采集站 | active | 56% (9次) | 44% (36次) | 命中 2/3，可播 2 |
-| 红牛采集站 | retire-candidate | 0% (12次) | 0% (77次) | 命中 2/3，可播 0 |
-| 火狐采集站 | retire-candidate | 0% (12次) | 0% (77次) | 命中 2/3，可播 0 |
-| 光速采集站 | retire-candidate | 0% (12次) | 0% (77次) | 命中 2/3，可播 0 |
-| 无印采集站 | retire-candidate | 0% (12次) | 0% (77次) | 命中 0/3，可播 0（JSONDecodeError: Expecting value: line 1 column 1 (char 0)） |
-| 乐逗（追光主源） | retire-candidate | 0% (12次) | 0% (77次) | 此版本已不再支持, 请更新至最新版本:@https://www.huohua.app |
-| 魔都资源 | active | 75% (12次) | 83% (69次) | 命中 2/3，可播 2 |
-| 暴风采集站 | standby | 0% (2次) | 8% (39次) | 命中 2/3，可播 0 |
-| 如意采集站 | active | 75% (12次) | 82% (73次) | 命中 2/3，可播 2 |
-| 速博采集站 | retire-candidate | 0% (12次) | 0% (77次) | 命中 2/3，可播 0 |
-| 极速采集站 | standby | 0% (2次) | 0% (13次) | 命中 2/3，可播 0 |
-| iKun采集站 | active | 92% (12次) | 86% (69次) | 命中 2/3，可播 2 |
-| 金鹰采集站 | active | 83% (12次) | 88% (73次) | 命中 2/3，可播 2 |
-| 新浪采集 | retire-candidate | 0% (12次) | 0% (77次) | 命中 2/3，可播 0 |
+| 映屿聚合站 | standby | 42% (12次) | 74% (68次) | 2/3 部可播，线路成功率 0.21 |
+| 360 采集站 | active | 33% (9次) | 77% (71次) | 命中 2/3，可播 0 |
+| 虎牙采集站 | active | 33% (9次) | 44% (41次) | 命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
+| 红牛采集站 | retire-candidate | 0% (12次) | 0% (82次) | 命中 2/3，可播 0 |
+| 火狐采集站 | retire-candidate | 0% (12次) | 0% (82次) | 命中 1/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
+| 光速采集站 | retire-candidate | 0% (12次) | 0% (82次) | 命中 1/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
+| 无印采集站 | retire-candidate | 0% (12次) | 0% (82次) | 命中 0/3，可播 0（JSONDecodeError: Expecting value: line 1 column 1 (char 0)） |
+| 乐逗（追光主源） | retire-candidate | 0% (12次) | 0% (82次) | 此版本已不再支持, 请更新至最新版本:@https://www.huohua.app |
+| 魔都资源 | active | 67% (12次) | 81% (74次) | 命中 2/3，可播 2（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
+| 如意采集站 | active | 67% (12次) | 81% (78次) | 命中 2/3，可播 2 |
+| 速博采集站 | retire-candidate | 0% (12次) | 0% (82次) | 命中 2/3，可播 0 |
+| iKun采集站 | active | 67% (12次) | 82% (74次) | 命中 2/3，可播 1 |
+| 金鹰采集站 | active | 75% (12次) | 86% (78次) | 命中 2/3，可播 2 |
+| 新浪采集 | retire-candidate | 0% (12次) | 0% (82次) | 命中 2/3，可播 0（HTTPError: HTTP Error 502: Bad Gateway） |
 
 ## 近期状态变化（最近 20 条）
-- 2026-12-12 00:33:59  360 采集站：active → standby（命中 1/3，可播 0（TimeoutError: The read operation timed out））
 - 2026-12-12 00:33:59  魔都资源：active → standby（命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]））
 - 2026-12-12 00:33:59  暴风采集站：retire-candidate → active（命中 1/3，可播 1（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]））
 - 2026-12-12 00:33:59  iKun采集站：active → standby（命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]））
@@ -44,6 +41,7 @@
 - 2026-12-14 01:42:02  虎牙采集站：active → standby（命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]））
 - 2026-12-14 09:50:02  360 采集站：standby → active（命中 2/3，可播 2）
 - 2026-12-14 09:50:02  虎牙采集站：standby → active（命中 2/3，可播 2）
+- 2026-12-14 21:05:47  映屿聚合站：active → standby（2/3 部可播，线路成功率 0.21）
 
 ## 待办（自动判定）
 - 退役候选：红牛采集站 → 需评估修复/退役
