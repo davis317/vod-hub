@@ -2,24 +2,6 @@
  "wallpaper": "https://bing.biturl.top/?resolution=1920&format=image&index=0&mkt=zh-CN",
  "sites": [
   {
-   "key": "vh_ikun",
-   "name": "iKun采集站",
-   "type": 1,
-   "api": "https://ikunzyapi.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "vh_huya",
-   "name": "虎牙采集站",
-   "type": 1,
-   "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8/at/json",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
    "key": "vh_mdzy",
    "name": "魔都资源",
    "type": 1,
@@ -33,6 +15,15 @@
    "name": "如意采集站",
    "type": 1,
    "api": "https://cj.rycjapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "vh_ikun",
+   "name": "iKun采集站",
+   "type": 1,
+   "api": "https://ikunzyapi.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
