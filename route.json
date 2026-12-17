@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-17 19:48:13",
+ "generated": "2026-12-17 21:50:58",
  "order": [
-  "rycj",
-  "jisu",
+  "mdzy",
+  "ikun",
   "jinying",
   "zy360",
-  "huya"
+  "rycj",
+  "jisu"
  ],
  "last_resort": [
   "dongpian",
-  "mdzy",
-  "bfzy",
-  "ikun"
+  "huya",
+  "bfzy"
  ],
  "sources": {
-  "rycj": {
+  "mdzy": {
    "adapter": "maccms",
-   "api": "https://cj.rycjapi.com/api.php/provide/vod/",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
    "tier": 2
   },
-  "jisu": {
+  "ikun": {
    "adapter": "maccms",
-   "api": "https://jszyapi.com/api.php/provide/vod/",
+   "api": "https://ikunzyapi.com/api.php/provide/vod/",
    "tier": 2
   },
   "jinying": {
@@ -34,9 +34,14 @@
    "api": "https://360zy.com/api.php/provide/vod/",
    "tier": 2
   },
-  "huya": {
+  "rycj": {
    "adapter": "maccms",
-   "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8/at/json",
+   "api": "https://cj.rycjapi.com/api.php/provide/vod/",
+   "tier": 2
+  },
+  "jisu": {
+   "adapter": "maccms",
+   "api": "https://jszyapi.com/api.php/provide/vod/",
    "tier": 2
   },
   "dongpian": {
@@ -44,19 +49,14 @@
    "api": "https://dongpian.ai",
    "tier": 1
   },
-  "mdzy": {
+  "huya": {
    "adapter": "maccms",
-   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+   "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8/at/json",
    "tier": 2
   },
   "bfzy": {
    "adapter": "maccms",
    "api": "https://bfzyapi.com/api.php/provide/vod/",
-   "tier": 2
-  },
-  "ikun": {
-   "adapter": "maccms",
-   "api": "https://ikunzyapi.com/api.php/provide/vod/",
    "tier": 2
   }
  },
