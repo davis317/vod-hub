@@ -11,33 +11,6 @@
    "filterable": 1
   },
   {
-   "key": "vh_ikun",
-   "name": "iKun采集站",
-   "type": 1,
-   "api": "https://ikunzyapi.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "vh_jinying",
-   "name": "金鹰采集站",
-   "type": 1,
-   "api": "https://jyzyapi.com/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "vh_zy360",
-   "name": "360 采集站",
-   "type": 1,
-   "api": "https://360zy.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
    "key": "vh_rycj",
    "name": "如意采集站",
    "type": 1,
@@ -51,6 +24,24 @@
    "name": "极速采集站",
    "type": 1,
    "api": "https://jszyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "vh_ikun",
+   "name": "iKun采集站",
+   "type": 1,
+   "api": "https://ikunzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "vh_jinying",
+   "name": "金鹰采集站",
+   "type": 1,
+   "api": "https://jyzyapi.com/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
