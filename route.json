@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-17 17:45:51",
+ "generated": "2026-12-17 19:48:13",
  "order": [
-  "zy360",
   "rycj",
+  "jisu",
   "jinying",
-  "huya",
-  "jisu"
+  "zy360",
+  "huya"
  ],
  "last_resort": [
   "dongpian",
@@ -14,14 +14,14 @@
   "ikun"
  ],
  "sources": {
-  "zy360": {
-   "adapter": "maccms",
-   "api": "https://360zy.com/api.php/provide/vod/",
-   "tier": 2
-  },
   "rycj": {
    "adapter": "maccms",
    "api": "https://cj.rycjapi.com/api.php/provide/vod/",
+   "tier": 2
+  },
+  "jisu": {
+   "adapter": "maccms",
+   "api": "https://jszyapi.com/api.php/provide/vod/",
    "tier": 2
   },
   "jinying": {
@@ -29,14 +29,14 @@
    "api": "https://jyzyapi.com/provide/vod/",
    "tier": 2
   },
+  "zy360": {
+   "adapter": "maccms",
+   "api": "https://360zy.com/api.php/provide/vod/",
+   "tier": 2
+  },
   "huya": {
    "adapter": "maccms",
    "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8/at/json",
-   "tier": 2
-  },
-  "jisu": {
-   "adapter": "maccms",
-   "api": "https://jszyapi.com/api.php/provide/vod/",
    "tier": 2
   },
   "dongpian": {
