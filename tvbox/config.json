@@ -20,15 +20,6 @@
    "filterable": 1
   },
   {
-   "key": "vh_jisu",
-   "name": "极速采集站",
-   "type": 1,
-   "api": "https://jszyapi.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
    "key": "vh_ikun",
    "name": "iKun采集站",
    "type": 1,
