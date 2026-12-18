@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-18 14:09:33",
+ "generated": "2026-12-18 16:11:04",
  "order": [
   "rycj",
-  "ikun",
-  "jinying"
+  "jinying",
+  "ikun"
  ],
  "last_resort": [
   "dongpian",
@@ -19,14 +19,14 @@
    "api": "https://cj.rycjapi.com/api.php/provide/vod/",
    "tier": 2
   },
-  "ikun": {
-   "adapter": "maccms",
-   "api": "https://ikunzyapi.com/api.php/provide/vod/",
-   "tier": 2
-  },
   "jinying": {
    "adapter": "maccms",
    "api": "https://jyzyapi.com/provide/vod/",
+   "tier": 2
+  },
+  "ikun": {
+   "adapter": "maccms",
+   "api": "https://ikunzyapi.com/api.php/provide/vod/",
    "tier": 2
   },
   "dongpian": {
