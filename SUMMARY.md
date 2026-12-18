@@ -1,4 +1,4 @@
-# 片源体检汇总（自动生成，最近一轮 2026-12-19 00:35:07）
+# 片源体检汇总（自动生成，最近一轮 2026-12-19 02:36:07）
 
 - 可用源 1；当前路由：jisu
 - 兜底(last_resort)：dongpian > zy360 > huya > mdzy > bfzy > rycj > ikun > jinying
@@ -6,13 +6,13 @@
 ## 各源可用率（up 占比）
 | 源 | 状态 | 24h | 7d | 本轮 |
 |---|---|---|---|---|
-| 红牛采集站 | retire-candidate | 0% (12次) | 0% (72次) | 命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
-| 火狐采集站 | retire-candidate | 0% (12次) | 0% (72次) | 命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
-| 光速采集站 | retire-candidate | 0% (12次) | 0% (72次) | 命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
+| 红牛采集站 | retire-candidate | 0% (12次) | 0% (72次) | 命中 2/3，可播 0 |
+| 火狐采集站 | retire-candidate | 0% (12次) | 0% (72次) | 命中 2/3，可播 0 |
+| 光速采集站 | retire-candidate | 0% (12次) | 0% (72次) | 命中 2/3，可播 0 |
 | 无印采集站 | retire-candidate | 0% (12次) | 0% (72次) | 命中 0/3，可播 0（JSONDecodeError: Expecting value: line 1 column 1 (char 0)） |
 | 乐逗（追光主源） | retire-candidate | 0% (12次) | 0% (72次) | 此版本已不再支持, 请更新至最新版本:@https://www.huohua.app |
-| 速博采集站 | retire-candidate | 0% (12次) | 0% (72次) | 命中 1/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
-| 极速采集站 | active | 50% (4次) | 25% (20次) | 命中 1/3，可播 1（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
+| 速博采集站 | retire-candidate | 0% (12次) | 0% (72次) | 命中 2/3，可播 0 |
+| 极速采集站 | active | 75% (4次) | 29% (21次) | 命中 2/3，可播 2 |
 | 新浪采集 | retire-candidate | 0% (12次) | 0% (72次) | 命中 2/3，可播 0 |
 
 ## 近期状态变化（最近 20 条）
