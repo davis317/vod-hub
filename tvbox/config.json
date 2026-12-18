@@ -2,15 +2,6 @@
  "wallpaper": "https://bing.biturl.top/?resolution=1920&format=image&index=0&mkt=zh-CN",
  "sites": [
   {
-   "key": "vh_mdzy",
-   "name": "魔都资源",
-   "type": 1,
-   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
    "key": "vh_rycj",
    "name": "如意采集站",
    "type": 1,

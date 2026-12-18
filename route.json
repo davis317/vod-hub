@@ -1,7 +1,6 @@
 {
- "generated": "2026-12-18 01:59:42",
+ "generated": "2026-12-18 14:09:33",
  "order": [
-  "mdzy",
   "rycj",
   "ikun",
   "jinying"
@@ -10,15 +9,11 @@
   "dongpian",
   "zy360",
   "huya",
+  "mdzy",
   "bfzy",
   "jisu"
  ],
  "sources": {
-  "mdzy": {
-   "adapter": "maccms",
-   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
-   "tier": 2
-  },
   "rycj": {
    "adapter": "maccms",
    "api": "https://cj.rycjapi.com/api.php/provide/vod/",
@@ -47,6 +42,11 @@
   "huya": {
    "adapter": "maccms",
    "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8/at/json",
+   "tier": 2
+  },
+  "mdzy": {
+   "adapter": "maccms",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
    "tier": 2
   },
   "bfzy": {
