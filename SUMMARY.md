@@ -1,4 +1,4 @@
-# 片源体检汇总（自动生成，最近一轮 2026-12-19 13:17:08）
+# 片源体检汇总（自动生成，最近一轮 2026-12-19 15:18:08）
 
 - 可用源 2；当前路由：huya > jinying
 - 兜底(last_resort)：dongpian > zy360 > mdzy > bfzy > rycj > jisu > ikun
@@ -6,15 +6,14 @@
 ## 各源可用率（up 占比）
 | 源 | 状态 | 24h | 7d | 本轮 |
 |---|---|---|---|---|
-| 虎牙采集站 | active | 33% (3次) | 51% (41次) | 命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
+| 虎牙采集站 | active | 25% (4次) | 50% (42次) | 命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
 | 红牛采集站 | retire-candidate | 0% (12次) | 0% (71次) | 命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
 | 火狐采集站 | retire-candidate | 0% (12次) | 0% (71次) | 命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
 | 光速采集站 | retire-candidate | 0% (12次) | 0% (71次) | 命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
 | 无印采集站 | retire-candidate | 0% (12次) | 0% (71次) | 命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
 | 乐逗（追光主源） | retire-candidate | 0% (12次) | 0% (71次) | 此版本已不再支持, 请更新至最新版本:@https://www.huohua.app |
 | 速博采集站 | retire-candidate | 0% (12次) | 0% (71次) | 命中 1/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
-| 极速采集站 | standby | 62% (8次) | 32% (25次) | 命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
-| 金鹰采集站 | active | 29% (7次) | 62% (58次) | 命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
+| 金鹰采集站 | active | 29% (7次) | 61% (59次) | 命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
 | 新浪采集 | retire-candidate | 0% (12次) | 0% (71次) | 命中 0/3，可播 0（HTTPError: HTTP Error 502: Bad Gateway） |
 
 ## 近期状态变化（最近 20 条）
