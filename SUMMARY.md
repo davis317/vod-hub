@@ -1,4 +1,4 @@
-# 片源体检汇总（自动生成，最近一轮 2026-12-21 05:54:09）
+# 片源体检汇总（自动生成，最近一轮 2026-12-21 07:58:09）
 
 - 可用源 7；当前路由：dongpian > huya > mdzy > rycj > jisu > ikun > jinying
 - 兜底(last_resort)：zy360 > bfzy
@@ -6,20 +6,19 @@
 ## 各源可用率（up 占比）
 | 源 | 状态 | 24h | 7d | 本轮 |
 |---|---|---|---|---|
-| 映屿聚合站 | active | 60% (5次) | 29% (24次) | 0/0 部可播，线路成功率 0 URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of  |
-| 360 采集站 | standby | 20% (5次) | 45% (31次) | 命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
-| 虎牙采集站 | active | 60% (5次) | 47% (34次) | 命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
+| 映屿聚合站 | active | 50% (6次) | 25% (24次) | 0/0 部可播，线路成功率 0 URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of  |
+| 虎牙采集站 | active | 50% (6次) | 46% (35次) | 命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
 | 红牛采集站 | retire-candidate | 0% (12次) | 0% (71次) | 命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
 | 火狐采集站 | retire-candidate | 0% (12次) | 0% (71次) | 命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
 | 光速采集站 | retire-candidate | 0% (12次) | 0% (71次) | 命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
 | 无印采集站 | retire-candidate | 0% (12次) | 0% (71次) | 命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
 | 乐逗（追光主源） | retire-candidate | 0% (12次) | 0% (71次) | 此版本已不再支持, 请更新至最新版本:@https://www.huohua.app |
-| 魔都资源 | active | 60% (5次) | 48% (33次) | 命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
-| 如意采集站 | active | 60% (5次) | 51% (41次) | 命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
+| 魔都资源 | active | 50% (6次) | 45% (33次) | 命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
+| 如意采集站 | active | 50% (6次) | 49% (41次) | 命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
 | 速博采集站 | retire-candidate | 0% (12次) | 0% (71次) | 命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
-| 极速采集站 | active | 60% (5次) | 39% (28次) | 命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
-| iKun采集站 | active | 60% (5次) | 46% (39次) | 命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
-| 金鹰采集站 | active | 60% (5次) | 53% (49次) | 命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
+| 极速采集站 | active | 50% (6次) | 38% (29次) | 命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
+| iKun采集站 | active | 50% (6次) | 44% (39次) | 命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
+| 金鹰采集站 | active | 50% (6次) | 51% (49次) | 命中 0/3，可播 0（URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]） |
 | 新浪采集 | retire-candidate | 0% (12次) | 0% (71次) | 命中 0/3，可播 0（HTTPError: HTTP Error 502: Bad Gateway） |
 
 ## 近期状态变化（最近 20 条）
