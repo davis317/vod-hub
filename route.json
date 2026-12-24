@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 16:29:00",
+ "generated": "2026-12-24 09:47:25",
  "order": [
   "dongpian",
   "zy360",
@@ -7,11 +7,11 @@
   "mdzy",
   "rycj",
   "jisu",
-  "ikun",
   "jinying"
  ],
  "last_resort": [
-  "bfzy"
+  "bfzy",
+  "ikun"
  ],
  "sources": {
   "dongpian": {
@@ -44,11 +44,6 @@
    "api": "https://jszyapi.com/api.php/provide/vod/",
    "tier": 2
   },
-  "ikun": {
-   "adapter": "maccms",
-   "api": "https://ikunzyapi.com/api.php/provide/vod/",
-   "tier": 2
-  },
   "jinying": {
    "adapter": "maccms",
    "api": "https://jyzyapi.com/provide/vod/",
@@ -57,6 +52,11 @@
   "bfzy": {
    "adapter": "maccms",
    "api": "https://bfzyapi.com/api.php/provide/vod/",
+   "tier": 2
+  },
+  "ikun": {
+   "adapter": "maccms",
+   "api": "https://ikunzyapi.com/api.php/provide/vod/",
    "tier": 2
   }
  },
