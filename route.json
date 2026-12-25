@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-25 16:06:41",
+ "generated": "2026-12-25 18:08:48",
  "order": [
   "dongpian",
   "zy360",
   "huya",
   "mdzy",
   "jisu",
-  "jinying",
-  "rycj"
+  "jinying"
  ],
  "last_resort": [
   "bfzy",
+  "rycj",
   "ikun"
  ],
  "sources": {
@@ -44,14 +44,14 @@
    "api": "https://jyzyapi.com/provide/vod/",
    "tier": 2
   },
-  "rycj": {
-   "adapter": "maccms",
-   "api": "https://cj.rycjapi.com/api.php/provide/vod/",
-   "tier": 2
-  },
   "bfzy": {
    "adapter": "maccms",
    "api": "https://bfzyapi.com/api.php/provide/vod/",
+   "tier": 2
+  },
+  "rycj": {
+   "adapter": "maccms",
+   "api": "https://cj.rycjapi.com/api.php/provide/vod/",
    "tier": 2
   },
   "ikun": {
